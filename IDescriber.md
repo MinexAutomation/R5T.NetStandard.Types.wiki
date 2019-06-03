@@ -1,4 +1,4 @@
-### `IDescriber` and `IDescriber<T>`
+# `IDescriber` and `IDescriber<T>`
 The `IDescriber` interface allows encapsulating the behavior of describing objects. The interface defines one method:
 
 `IDescriber.Describe(Object)`
